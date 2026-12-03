@@ -1,0 +1,102 @@
+// Muscle_Tissue.txt 
+
+[Cardiac Muscle]
+1. How would you describe this section of the specimen? <Q1>
+   ans: Longitudinal / Longitudinal section
+   
+2. How would you describe this section of the specimen? <Q2>
+   ans: Cross / Cross section
+
+3. What is the specimen of this structure?
+   ans: Heart
+   
+4. Describe how the nucleus is observed in the structure.
+   ans: Single / Central
+
+5. Describe how the fibers are observed in the structure.
+   ans: Short, Branched, Anastomosing
+   
+6. What is the function of this structure?
+   ans: Heartbeat / Pumps blood
+
+7. Name one occurence where you can find this structure.
+   ans: Heart / Root base of the Superior and Inferior Vena Cava
+
+8. A specialized structure that is responsible for cell to cell attachment in cardiac muscles. <Q3>
+   ans: Intercalated disc
+   
+9. Specialized modified cardiac muscle for impulse conduction.
+   ans: Purkinje fiber / Purkinje fibers
+
+10. T/F: Can you find purkinje cells in this structure?
+   ans: F / False / Purkinje FIBERS not cells
+   
+11. T/F: You can find striations in this structure.
+   ans: T / True
+   
+[Skeletal Muscle]
+1. How would you describe this section of the specimen? <Q1>
+   ans: Longitudinal / Longitudinal section
+   
+2. How would you describe this section of the specimen? <Q2>
+   ans: Cross / Cross section
+
+3. What is the specimen of this structure?
+   ans: Circumvallate Papillae
+   
+4. Describe how the nucleus is observed in the structure.
+   ans: Multiple / Peripheral
+
+5. Describe how the fibers are observed in the structure.
+   ans: Long, Cylindrical, Unbranched
+   
+6. What is the function of this structure?
+   ans: Voluntary movement of limbs
+
+7. Name one occurence where you can find this structure.
+   ans: Humerus / Attached to bone EXCEPT intrinsic mucle of tongue, upper part of esophagus, and some facial muscle
+
+8. Describe the manner of contraction for this structure.
+   ans: Swift / Forceful / Not resistant to fatigue
+
+9. T/F: Can you find purkinje cells in this structure?
+   ans: F / False
+
+11. T/F: You can find striations in this structure.
+   ans: T / True
+
+[Smooth Muscle]
+1. How would you describe this section of the specimen? <Q1>
+   ans: Cross / Cross section
+   
+2. How would you describe this section of the specimen? <Q2>
+   ans: Longitudinal / Longitudinal section
+
+3. What is the specimen of this structure?
+   ans: Ileum
+   
+4. Describe how the nucleus is observed in the structure.
+   ans: Single / Central
+
+5. Describe how the fibers are observed in the structure.
+   ans: Short, Spindle
+   
+6. What is the function of this structure?
+   ans: Excitation / Gut peristalsis / Uterine contractions
+
+7. Name one occurence where you can find this structure.
+   ans: Tunica media of blood vessels / Urinary bladder / Ureter / Uterus / Arrector Pili
+
+8. Describe the manner of contraction for this structure.
+   ans: Slow / Sustained / Resistant to fatigue
+
+9. T/F: Can you find purkinje cells in this structure?
+   ans: F / False
+
+10. T/F: You can find striations in this structure.
+   ans: F / False
+
+[General]
+1. Which muscle fiber is the largest? 
+   ans: Skeletal / Skeletal Muscle
+
