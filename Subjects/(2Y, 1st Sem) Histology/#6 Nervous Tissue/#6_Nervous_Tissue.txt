@@ -1,0 +1,113 @@
+// Nervous_Tissue.txt 
+
+[Spinal Cord]
+1. Label the part highlighted. <Q1>
+   ans: Gray matter
+   
+2. Label the part highlighted. <Q2>
+   ans: White matter
+   
+3. Label the structure highlighted. <Q3>
+   ans: Central canal / Ependymal canal
+
+//UNSURE ABOUT THIS BUT I REMEMBER SA PRACS
+4. Aside from nerve cells, what other cells can be observed in this structure? 
+   ans: Ependymal cell / Ependymal cells
+
+5. What is the specimen for this structure?
+   ans: Spinal cord
+   
+[Cerebellum]
+1. Label the layer highlighted. <Q1>
+   ans: Outer molecular layer
+   
+2. Label the layer highlighted. <Q2>
+   ans: Inner granular layer
+   
+3. Label the structure highlighted. <Q3>
+   ans: Gray matter
+   
+4. Label the structure highlighted. <Q4>
+   ans: White matter
+
+5. Label the cell observed. <Q5>
+   ans: Purkinje cell
+
+6. What is the specimen for this structure?
+   ans: Cerebellum
+
+[Spinal Ganglion]
+1. What is the specimen for this structure?
+   ans: Spinal Ganglion
+
+2. What specific cells can be observed in this structure? 
+   ans: Capsule cell / Capsule cells / Satellite cell / Satellite cells
+
+3. What is the supporting tissue of this structure? 
+   ans: Areolar connective tissue
+
+4. Describe the stain of the cytoplasm in this structure.
+   ans: Basophilic
+
+5. What is the function of this structure?
+   ans: Relay impulses from body to CNS
+
+6. What is the function of specific cells observed in this structure? 
+   ans: Supply nutrients to neurons
+   
+[Terminal Ganglion]
+1. What is the specimen for this structure?
+   ans: Ileum
+
+2. What is the supporting tissue of this structure? 
+   ans: Areolar connective tissue
+
+3. Describe the stain of the cytoplasm in this structure.
+   ans: Basophilic
+
+4. What is the function of this structure?
+   ans: Relay impulses from CNS to smooth muscles / motor innervation
+
+5. This structure is also known as what?
+   ans: Motor ganglion
+
+6. Name one occurence of an internal organ with smooth muscle.
+   ans: Urinary bladder / Large intestine / Ileum
+
+[Small Nerve]
+//NO ZOOM OUT PICTURE OF SMALL NERVE!!!!!!!!!!!!!
+1. What is the specimen for this structure? <Q1>
+   ans: Sciatic nerve
+
+2. Label the part highlighted. <Q2>
+   ans: Neurilemma
+
+3. Label the part highlighted. <Q3>
+   ans: Myelin sheath
+
+4. Label the part highlighted. <Q4>
+   ans: Axon
+
+5. The blood vessels that supply nutrients to nerves in this structure are referred to as?
+   ans: Vas nervorum
+
+[Vater Pacinian Corpuscle]
+1. Label the part highlighted. <Q1>
+   ans: Inner bulb
+   
+2. Label the cell highlighted. <Q2>
+   ans: Fibroblasts
+   
+3. Label the part highlighted. <Q3>
+   ans: Lamellae
+   
+4. Label the part highlighted. <Q4>
+   ans: Concentric circles
+   
+5. What is the specimen for this structure?
+   ans: Thick skin
+
+6. What is the function of this structure?
+   ans: Deep pressure sensation
+
+
