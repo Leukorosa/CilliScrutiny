@@ -1,4 +1,4 @@
-// Epithelium.txt 
+// Cartilage and Bone.txt 
 
 [Adult Hyaline Cartilage]
 1. Label the part highlighted. <Q1>
