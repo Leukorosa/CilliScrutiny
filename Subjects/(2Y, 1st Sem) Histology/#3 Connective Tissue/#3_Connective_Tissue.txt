@@ -11,7 +11,7 @@
    ans: Longitudinal / Longitudinal section
    
 4. How would you describe the appearance of this section of the specimen? <Q2>
-   ans: Slender homogenous parallel bands
+   ans: Slender homogeneous parallel bands
    
 5. Label this part of the structure. <Q3>
    ans: Elastic fiber / Elastic fibers
@@ -22,7 +22,7 @@
 7. What is the specimen of this structure?
    ans: Ligamentum nuchae
    
-8. Name one occurence where you can find this structure.
+8. Name one occurrence where you can find this structure.
    ans: Large arteries / ligamentum nuchae / flava
    
 9. What are the preponderant cells of this structure?
