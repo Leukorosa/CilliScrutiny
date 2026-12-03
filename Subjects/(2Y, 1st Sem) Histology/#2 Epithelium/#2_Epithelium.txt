@@ -1,0 +1,242 @@
+// Epithelium.txt 
+
+[Simple Squamous Epithelium]
+1. What is the specimen of the epithelium shown? <Q1>
+   ans: Mesentery
+
+2. How would you describe the characteristics of the epithelium shown? <Q1>
+   ans: Fine serrated interlocking borders
+
+3. Name one occurence where you could find this epithelium. <Q1>
+   ans: Pleura / Pericardium / Peritoneum
+
+4. Stain used for this epithelium. <Q1>
+   ans: Silver Nitrate
+
+5. Label the part highlighted. <Q2>
+   ans: Bowman's capsule
+
+6. Label the part highlighted. <Q3>
+   ans: Glomerulus
+   
+7. Name one occurence where you could find this epithelium. <Q4>
+   ans: Lung alveoli / Rete testis / Thin segment of Henle's loop
+
+8. What is the specimen of the epithelium shown? <Q4> 
+   ans: Renal Cortex of the Kidney
+   
+9. How would you describe the nucleus observed in this structure? <Q4> 
+   ans: Flattened spindle shaped
+   
+10. What is the function of the epithelium shown? 
+   ans: Lubrication
+
+11. Classify the epithelium.
+   ans: Simple Squamous Epithelium
+
+
+
+[Simple Cuboidal Epithelium]
+1. What is the specimen of the epithelium shown? <Q1>
+   ans: Thyroid
+
+2. Label the part highlighted. <Q2>
+   ans: Thyroid colloid
+   
+3. How would you describe material that made up this part of the structure? <Q2>
+   ans: Acidophilic and homogenous
+
+4. What is the specimen of the epithelium shown? <Q3>
+   ans: Renal Medulla of the Kidney
+   
+5. How would you describe the nucleus observed in this structure? 
+   ans: Round / Central
+   
+6. What is the function of the epithelium shown? 
+   ans: Absorption / Secretion / Barrier
+
+7. Name one occurence where you could find this epithelium. 
+   ans: Rete testis / Thyroid follicle / Kidney tubules / Surface of ovary
+
+8. Classify the epithelium. 
+   ans: Simple Cuboidal Epithelium
+
+
+
+[Plain Simple Columnar Epithelium]
+1. Label the part highlighted. <Q1>
+   ans: Basal surface / apical surface
+   
+2. Label the part highlighted. <Q2>
+   ans: Free surface
+
+3. What is the specimen where you can find this epithelium?
+   ans: Ileum
+
+4. Where would you describe the nucleus is observed in this structure? 
+   ans: Basal portion
+
+5. What is the function of the epithelium shown? 
+   ans: Absorption / Secretion
+
+6. Name one occurence where you could find this epithelium. 
+   ans: Gallbladder / Stomach lining / Uterus
+
+7. T/F: There are goblet cells observed in the gallbladder.
+   ans: F / Gallbladder only has MICROVILLI and not goblet cells for absorption.
+   
+8. Classify the epithelium. 
+   ans: Plain Simple Columnar Epithelium / Simple Columnar Epithelium (Plain)
+
+
+   
+[Ciliated Simple Columnar Epithelium]
+1. What is the specimen where you can find this epithelium?
+   ans: Oviduct
+
+2. What is the apical sell surface specialization of this epithelium?
+   ans: Ciliated
+
+3. T/F: The apical sell surface specialization is motile.
+   ans: T / True
+
+4. Classify the epithelium. 
+   ans: Ciliated Simple Columnar Epithelium / Simple Columnar Epithelium with Cilia
+
+
+   
+[Plain Pseudostratified Columnar Epithelium]
+1. What is the specimen where you can find this epithelium?
+   ans: Spermatic cord
+
+2. Name one occurence where you could find this epithelium. 
+   ans: Penile urethra / Distal end of spermatic cord
+   
+2. Classify the epithelium. 
+   ans: Plain Pseudostratified Columnar Epithelium / Pseudostratified Columnar Epithelium (Plain)
+
+
+   
+[Ciliated Pseudostratified Columnar Epithelium]
+1. Label the cell highlighted. <Q1>
+   ans: Goblet cell
+
+2. What is the specimen where you can find this epithelium?
+   ans: Trachea
+
+3. What is the apical sell surface specialization of this epithelium?
+   ans: Ciliated
+
+3. What is the function of the apical sell surface specialization in this epithelium?
+   ans: Move mucus from lungs to mouth / Expectoration
+   
+4. T/F: The apical sell surface specialization is non-motile.
+   ans: F / False
+
+5. Name one occurence where you could find this epithelium. 
+   ans: Trachea / Primary Bronchi
+
+6. Classify the epithelium. 
+   ans: Ciliated Pseudostratified Columnar Epithelium / Pseudostratified Columnar Epithelium with Cilia
+
+
+
+[Pseudostratified Columnar Epithelium with Stereocilia]
+1. What is the specimen where you can find this epithelium?
+   ans: Epididymis
+
+2. What is the apical sell surface specialization of this epithelium?
+   ans: Stereocilia
+
+3. What is the function of the apical sell surface specialization in this epithelium?
+   ans: Absorption
+   
+4. T/F: The apical sell surface specialization is non-motile.
+   ans: T / True
+   
+2. Classify the epithelium. 
+   ans: Pseudostratified Columnar Epithelium with Stereocilia
+
+   
+
+[Stratified Squamous Epithelium]
+1. What is the specimen where you can find this epithelium?
+   ans: Epiglottis
+
+2. What is the function of this epithelium?
+   ans: Barrier / Protection
+   
+3. Name one occurence where you could find this epithelium. 
+   ans: Skin / Vagina / Tongue / Circumvallate Papillae / Esophagus (Upper and Lower 3rd)
+   
+4. Classify the epithelium. 
+   ans: Stratified Squamous Epithelium
+// SOON: ADD PICTURE FOR KERATINIZED SQUAMOUS
+
+
+
+[Transitional Epithelium]
+1. What is the specimen where you can find this epithelium?
+   ans: Ureter / Urinary Bladder
+   
+2. How would you describe this epithelium if it is in a relaxed state?
+   ans: Dome-shaped
+   
+3. How would you describe this epithelium if it is in a stretched state?
+   ans: Flattened
+   
+4. What is the apical sell surface specialization of this epithelium?
+   ans: Condensed borders
+   
+5. What is the function of this epithelium?
+   ans: Distention / Protect against caustic effect of urine
+   
+6. Name one occurence where you could find this epithelium. 
+   ans: Ureter / Urinary Bladder
+   
+7. Classify the epithelium. 
+   ans: Transitional Epithelium
+   
+
+[Serous Glandular Epithelium]
+1. What is the specimen where you can find this epithelium?
+   ans: Parotid Gland
+
+2. What is the specimen where you can find both this epithelium, and the other glandular epithelium?
+   ans: Circumvallate Papillae
+   
+3. How would you describe how the cells observed? 
+   ans: Grouped in clusters of acini / Grouped in clusters called acini
+
+4. What is the function of this epithelium?
+   ans: Secretion for lubrication
+   
+5. How would you describe the secretions of this epithelium?
+   ans: Watery
+  
+6. Classify the epithelium. 
+   ans: Serous Glandular Epithelium
+   
+
+[Mucous Glandular Epithelium]
+1. What is the specimen where you can find this epithelium?
+   ans: Sublingual Gland / Submaxillary or Submandibular Gland 
+
+2. What is the specimen where you can find both this epithelium, and the other glandular epithelium?
+   ans: Circumvallate Papillae
+   
+3. How would you describe how the cells observed? 
+   ans: Grouped in clusters of acini / Grouped in clusters called acini
+
+4. What is the function of this epithelium?
+   ans: Secrete products
+  
+5. Classify the epithelium. 
+   ans: Mucous Glandular Epithelium
+   
+// IDK HOW TO ADD BUT YEAH SEROUS DEMILUNE = CAP
+   
+[General]
+1. Which stain is used in this exercise (aside from the epithelium with the Mesentery specimen)?
+   ans: Hematoxylin and Eosin
+
