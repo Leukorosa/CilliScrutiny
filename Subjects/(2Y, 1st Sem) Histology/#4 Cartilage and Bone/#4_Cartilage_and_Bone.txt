@@ -1,0 +1,177 @@
+// Epithelium.txt 
+
+[Adult Hyaline Cartilage]
+1. Label the part highlighted. <Q1>
+   ans: Chondrocytes
+   
+2. Label the part highlighted. <Q2>
+   ans: Perichondrium
+   
+3. Label the part highlighted. <Q3>
+   ans: Matrix
+   
+4. Label the part highlighted. <Q4>
+   ans: Hyaline Cartilage / Adult Hyaline Cartilage
+   
+5. Label the part highlighted. <Q5>
+   ans: Lacuna
+
+6. Label the part highlighted. <Q6>
+   ans: Cell Family / Cell Families
+   
+7. What is the specimen of the structure shown?
+   ans: Trachea
+   
+8. What are the preponderant cells of the structure shown?
+   ans: Chondrocytes
+
+9. What are the preponderant fibers of the structure shown?
+   ans: Type 2 Collagen Fibers
+
+10. What is the function of structure shown?
+   ans: Support / Skeletal framework
+
+11. Name one occurence where you can find this structure.
+   ans: Nose / Larynx / Bronchi / Wall of Trachea / Costal Cartilage
+
+12. How would you describe the stain of the matrix?
+   ans: Basophilic
+
+
+
+[Elastic Cartilage]
+1. Label the part highlighted. <Q1>
+   ans: Lacuna
+   
+2. Label the part highlighted. <Q2>
+   ans: Cell Family / Cell Families
+   
+3. Label the part highlighted. <Q3>
+   ans: Chondrocytes
+   
+4. Label the part highlighted. <Q4>
+   ans: Elastic Cartilage
+   
+5. Label the part highlighted. <Q5>
+   ans: Perichondrium
+
+6. Label the part highlighted. <Q6>
+   ans: Areas of Fatty Degeneration
+
+7. What is the specimen of the structure shown?
+   ans: Epiglottis
+
+8. What are the preponderant cells of the structure shown?
+   ans: Chondrocytes
+
+9. What are the preponderant fibers of the structure shown?
+   ans: Elastic Fibers
+   
+10. How would you describe the lacuna of the preponderant cells of this structure compared to a Hyaline one?
+   ans: Larger lacuna
+
+11. What is the function of structure shown?
+   ans: Provide elasticity
+   
+12. Name one occurence where you can find this structure.
+   ans: Pinna of Ear / Epiglottis / External Auditory Meatus
+
+13. How would you describe the stain of the matrix?
+   ans: Acidophilic
+   
+14. T/F: Fatty degeneration areas are present in this cartilage of this structure.
+   ans: F / False / Only WITHIN the PERICHONDRIUM
+
+
+
+[Fibrocartilage]
+1. What is the specimen of the structure shown?
+   ans: Intervertebral Disc
+
+2. What are the preponderant cells of the structure shown?
+   ans: Chondrocytes
+
+3. What are the preponderant fibers of the structure shown?
+   ans: Collagen Fibers
+   
+4. How would you describe the ground substance of this structure?
+   ans: Amorphous
+
+5. How would you describe the matrix of this structure?
+   ans: Scanty
+
+6. What is the function of structure shown?
+   ans: Provide elasticity
+   
+7. Name one occurence where you can find this structure.
+   ans: Symphis pubis / Annulus fibrosus / Mandibulo-temporal joint
+
+8. How would you describe the stain of the matrix?
+   ans: Acidophilic
+
+8. How would you describe the overall appearance of this structure?
+   ans: Herring-bone
+   
+
+
+[Bone Tissue]
+1. Label the structure highlighted. <Q1>
+   ans: Volkmann canal
+
+2. What is the function of this structure? <Q1>
+   ans: Connects haversian canals.
+
+3. Label the structure highlighted. <Q2>
+   ans: Haversian canal
+
+4. Label the structure highlighted. <Q2>
+   ans: Osteon / Haversian system
+
+5. Label the structure highlighted. <Q3>
+   ans: Canaliculi
+
+6. Label the cell highlighted. <Q4>
+   ans: Osteocyte
+
+7. These cells develop _____ to the lamellae. <Q4>
+   ans: Parallel
+
+8. Label the structure highlighted. <Q5>
+   ans: Haversian lamella
+
+9. Label the structure highlighted. <Q6>
+   ans: Interstitial lamellae
+   
+9. What is the specimen of the structure shown?
+   ans: Compact Bone
+
+10. What are the preponderant cells of the structure shown?
+   ans: Osteocytes
+
+
+[Developing Long Bone]
+1. What zone is shown in the illustration? <Q1>
+   ans: Zone of Resting Cartilage
+
+2. What zone is shown in the illustration? <Q2>
+   ans: Zone of Young Proliferating Cartilage
+
+3. What zone is shown in the illustration? <Q3>
+   ans: Zone of Hypertropic Cartilage
+
+4. What zone is shown in the illustration? <Q4>
+   ans: Zone of Calcifying Cartilage
+
+5. What zone is shown in the illustration? <Q5>
+   ans: Zone of Devloping Trabeculae of the Metaphysis
+
+6. What zone is shown in the illustration? <Q6>
+   ans: Zone of Resorption
+
+7. What zone can you find osteoclasts?
+   ans: Zone of Resorption
+
+8. Name one cell that chondrocytes can differentiate to. 
+   ans: Osteocyte / Osteoblast 
+
+
