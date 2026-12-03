@@ -1,0 +1,157 @@
+// Connective_Tissue.txt 
+
+[Dense Connective Tissue]
+1. How would you describe this section of the specimen? <Q1>
+   ans: Cross / Cross section
+
+2. How would you describe the appearance of this section of the specimen? <Q1>
+   ans: Small rounded polyhedral bodies
+
+3. How would you describe this section of the specimen? <Q2>
+   ans: Longitudinal / Longitudinal section
+   
+4. How would you describe the appearance of this section of the specimen? <Q2>
+   ans: Slender homogenous parallel bands
+   
+5. Label this part of the structure. <Q3>
+   ans: Elastic fiber / Elastic fibers
+   
+6. Label this part of the structure. <Q4>
+   ans: Fibroblasts
+
+7. What is the specimen of this structure?
+   ans: Ligamentum nuchae
+   
+8. Name one occurence where you can find this structure.
+   ans: Large arteries / ligamentum nuchae / flava
+   
+9. What are the preponderant cells of this structure?
+   ans: Fibroblasts
+
+10. What are the preponderant fibers of this structure?
+   ans: Elastic fibers
+
+[Mesenchymal Connective Tissue]
+1. Label the structure highlighted. <Q1>
+   ans: Notochord
+   
+2. What is the function of this structure? <Q1>
+   ans: Axial support 
+
+3. This structure develops into what? <Q1>
+   ans: Vertebral column
+
+4. Label the structure highlighted. <Q2>
+   ans: Neural tube
+   
+5. This structure develops into what? <Q2>
+   ans: Central nervous system
+   
+6. Label the structure highlighted. <Q3>
+   ans: Central canal
+   
+7. What is the specimen of this structure?
+   ans: Pig embryo
+   
+8. What is the function of this structure?
+   ans: Packing substance for the embryo
+   
+9. What are the preponderant cells of this structure?
+   ans: Mesenchymal cells
+
+10. Decribe the shape of the preponderant cells of this structure.
+   ans: Spindle / Fusiform
+   
+11. What are the preponderant fibers of this structure?
+   ans: Collagen fibers
+
+12. What is the function of the preponderant fibers of this structure?
+   ans: Enclosement of embryo
+
+[Mucous Connective Tissue]
+1. Label the structure highlighted. <Q1>
+   ans: Amnion
+
+2. Label the structure highlighted. <Q2>
+   ans: Lumen
+   
+3. How many umbilical blood vessels can be distinguished in this structure?
+   ans: 3 / Two arteries and one vein
+   
+4. What are the preponderant cells of this structure?
+   ans: Fibroblasts
+   
+5. What are the preponderant fibers of this structure?
+   ans: Collagen fibers
+
+6. What is the specimen of this structure?
+   ans: Umbilical cord
+   
+[Areolar Connective Tissue]
+1. What is the lining epithelium of this structure? <Q1>
+   ans: Stratified squamous epithelium
+
+2. What do you call the part below the lining epithelium? <Q2>
+   ans: Lamina propia
+   
+3. What is the specimen of this structure?
+   ans: Vagina
+   
+4. Name one occurence where you can find this structure.
+   ans: Epiglottis / skin / tongue / esophagus / vagina in adult
+
+5. What are the preponderant cells of this structure?
+   ans: Fibroblasts
+
+6. What are the preponderant fibers of this structure?
+   ans: Collagen fibers
+
+[Lymphoid Connective Tissue]
+1. Label the structure highlighted. <Q1>
+   ans: Germinal center of Flemming
+
+2. What is the function of this structure?. <Q1>
+   ans: SMTH LYMPHOCYTES IDKKK??? CHECK
+
+3. What is the specimen of this structure?
+   ans: Palatine tonsil
+   
+4. Name one occurence where you can find this structure.
+   ans: Palatine tonsil / lymph node
+
+5. What are the preponderant cells of this structure?
+   ans: Fibroblasts
+
+6. What are the preponderant fibers of this structure?
+   ans: Reticular fibers
+
+7. What is the other name for this structure?
+   ans: Adenoid Connective Tissue
+   
+[Adipose Connective Tissue]
+1. What is the specimen of this structure?
+   ans: Thick skin
+   
+2. Name one occurence where you can find this structure.
+   ans: Thick skin / thin skin / tongue
+   
+3. What are the preponderant cells of this structure?
+   ans: Adipocytes
+
+4. What are the preponderant fibers of this structure?
+   ans: Type 3 and 4 Collagen fibers
+
+
+//NO IMAGE FOR ELASTIC FIBERS
+[Elastic Connective Tissue]
+1. What is the specimen of this structure?
+   ans: Artery / Veins / Blood vessels (preferably the artery)
+   
+2. What are the preponderant cells of this structure?
+   ans: Fibroblasts
+
+3. What are the preponderant fibers of this structure?
+   ans: Elastic fibers
+
+
+
