@@ -1,0 +1,105 @@
+// Cell_Structure.txt 
+
+[Nerve Cell]
+1. How would you describe this part of the cell? <Q1>
+   ans: Fish-eye nucleus / Fish eye nucleus / Fisheye nucleus
+   
+2. What is the specimen where you can find this cell?
+   ans: Spinal cord
+
+3. How would you describe the shape of this cell?
+   ans: Stellate
+   
+4. Name one occurence where you can find this cell.
+   ans: Brain / Spinal cord / Grey matter area of the spinal cord / Grey matter area of the brain
+
+5. Describe the arrangement of the cell observed.
+   ans: Singly / Individually
+   
+6. What is the function of this cell?
+   ans: Conduct impulses
+
+7. Fibrils can be observed with this stain.
+   ans: Silver stain
+
+8. Nissl bodies can be observed with this stain.
+   ans: Cresyl violet stain
+
+[Liver Cell]
+1. Label the structure highlighted. <Q1>
+   ans: Central vein
+   
+2. Label the structure highlighted. <Q2>
+   ans: Sinusoid / Sinusoids
+
+3. What is the function of this structure? <Q2>
+   ans: Blood-hepatocyte exchange / blood hepatocyte exchange
+
+4. How would you describe the shape of this cell?
+   ans: Cuboidal
+   
+5. Name one occurence where you can find this cell.
+   ans: Liver
+
+6. Describe the arrangement of the cell observed.
+   ans: Radial / Radial from the central vein
+   
+7. These cells are arranged through what structure?
+   ans: Hepatic cords / Hepatic cord
+
+8. In humans, the central structure is shaped how? <Q3>
+   ans: Circular
+
+9. In pigs, the central structure is shaped how? <Q4>
+   ans: Linear
+
+10. What is the specimen where you can find this cell?
+   ans: Liver
+
+11. What is the function of this cell?
+   ans: Detoxification / Detox
+
+[Granulosa Lutein Cell]
+   
+1. What is the specimen where you can find this cell?
+   ans: Corpus luteum
+
+2. How would you describe the shape of this cell?
+   ans: Large polyhedral
+   
+3. Name one occurence where you can find this cell.
+   ans: Corpus luteum
+   
+4. What is the function of this cell?
+   ans: Secrete estrogen / Production of sex steroids
+
+4. T/F: Theca cells are more rounded compared to the cell in the image.
+   ans: F / Theca = flat and smaller, Granulosa Lutein = more rounded
+   
+[Ovum]
+1. Label the structure highlighted. <Q1>
+   ans: Zona pellucida
+   
+2. Label the structure highlighted. <Q2>
+   ans: Corona radiata
+   
+3. What is the specimen where you can find this cell?
+   ans: Ovary
+
+4. How would you describe the shape of this cell?
+   ans: Large spherical
+   
+5. Name one occurence where you can find this cell.
+   ans: Adult ovary
+   
+6. What is the function of this cell?
+   ans: Female gamete reproduction
+   
+[General]
+1. Which cell is the biggest in this exercise?
+   ans: Ovum / Ovum cell
+
+
+// Idk I'm unsure how to question the staining :((((
+
+
