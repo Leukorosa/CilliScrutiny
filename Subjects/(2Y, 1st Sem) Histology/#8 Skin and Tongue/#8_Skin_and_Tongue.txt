@@ -1,0 +1,221 @@
+// Skin_and_Tongue.txt 
+
+[Filiform and Fungiform Papillae]
+1. Label the structure highlighted. <Q1>
+   ans: Fungiform Papillae
+   
+2. This type of structure is known for what kind of projections? <Q1>
+   ans: Mushroom / Mushroom-like
+
+3. This type of structure has what kind of function? <Q1>
+   ans: Mechanosensation, Gustation
+
+4. If you were to find taste buds at this structure, where would they be found at? <Q1>
+   ans: Apical surface / upper surface
+
+5. Label the structure highlighted. <Q2>
+   ans: Filiform Papillae
+   
+6. This type of structure is known for what kind of projections? <Q2>
+   ans: Coned / Pointed / Coned Pointed
+
+7. This type of structure has what kind of function? <Q2>
+   ans: Mechanical manipulation, tactile sensation
+
+8. The layer below this structure is? <Q3>
+   ans: Areolar connective tissue
+
+9. The lining epithelium of this layer is? <Q4>
+   ans: Stratified squamous epithelium
+   
+10. The lining epithelium of this layer is? <Q5>
+   ans: Keratinized Stratified squamous epithelium
+
+11. Label the muscle layer highlighted. <Q6>
+   ans: Skeletal muscle
+
+12. What is the specimen of this structure?
+   ans: Tongue
+
+13. Taste buds in this structure taste how? <Q1>
+   ans: Bitter
+
+14. The projections of underlying connective tissue capped by the epithelium in this structure are collectively known as?
+   ans: Lingual Papillae
+   
+15. T/F: There is a submucosa in this structure.
+   ans: F / No submucosa since the specimen of this structure is made of a mass of skeletal muscle
+
+
+[Circumvallate Papillae]
+1. Label the structure highlighted. <Q1>
+   ans: Circumvallate Papillae
+   
+2. This type of structure is known for what kind of projections? <Q1>
+   ans: Dome / Dome-shaped
+
+3. The layer below this structure is? <Q2>
+   ans: Areolar connective tissue
+   
+4. The lining epithelium of this layer is? <Q3>
+   ans: Stratified squamous epithelium
+
+5. Label the muscle layer highlighted. <Q4>
+   ans: Adipose muscle
+
+6. Label this structure highlighted. <Q5>
+   ans: Taste buds
+
+7. This structure is usually found on which region of the epithelium? <Q5>
+   ans: Lateral
+
+8. Label this structure highlighted. <Q6>
+   ans: Serous glands of von Ebner 
+
+9. This structure functions for what purpose? <Q6>
+   ans: Trench cleansing / flushing out food particles
+
+10. This structure is usually found where? <Q6>
+   ans: Below the papilla / Below papilla
+   
+11. What is the specimen of this structure?
+   ans: Tongue
+   
+12. Taste buds in this structure taste how?
+   ans: Bitter
+   
+13. The projections of underlying connective tissue capped by the epithelium in this structure are collectively known as?
+   ans: Lingual Papillae
+   
+14. T/F: There is a submucosa in this structure.
+   ans: F / No submucosa since the specimen of this structure is made of a mass of skeletal muscle
+
+
+[Thin Skin]
+1. Label the layer highlighted. <Q1>
+   ans: Epidermis
+
+2. Label the layer highlighted. <Q2>
+   ans: Dermis
+
+3. Label the layer highlighted. <Q3>
+   ans: Hypodermis
+
+4. Label the stratum highlighted in the epidermis. <Q4>
+   ans: Stratum Disjunctum
+
+5. Label the stratum highlighted in the epidermis. <Q5>
+   ans: Stratum Corneum
+
+6. Label the stratum highlighted in the epidermis. <Q6>
+   ans: Stratum Granulosum
+   
+7. Label the stratum highlighted in the epidermis. <Q7>
+   ans: Stratum Spinosum
+   
+8. Label the stratum highlighted in the epidermis. <Q8>
+   ans: Stratum Basale
+
+9. Label the layer highlighted in the dermis. <Q9>
+   ans: Papillary Layer
+   
+10. Label the layer highlighted in the dermis. <Q10>
+   ans: Reticular Layer
+
+11. Label the gland higlighted. <Q11>
+   ans: Sebaceous Gland
+
+12. Label the gland higlighted. <Q12>
+   ans: Eccrine Sweat Gland
+
+13. Label the part higlighted. <Q13>
+   ans: Arrector pili muscle
+
+14. This part is responsible for causing what? <Q13>
+   ans: Goosebumps
+
+15. Label the part higlighted. <Q14>
+   ans: Hair follicle
+
+16. Label the part higlighted. <Q15>
+   ans: Dermal root sheath
+
+17. Label the part higlighted. <Q16>
+   ans: Internal root sheath
+
+18. Label the part higlighted. <Q17>
+   ans: External root sheath
+
+19. Label the part higlighted. <Q18>
+   ans: Epidermal root sheath
+
+20. Label the part higlighted. <Q19>
+   ans: Hair papillae
+
+21. Label the part higlighted. <Q20>
+   ans: Hair matrix
+
+22. Label the part higlighted. <Q21>
+   ans: Hair bulb
+
+23. What is the specimen of this structure?
+   ans: Portion of the scalp
+   
+[Thick Skin]
+1. Label the stratum highlighted in the epidermis. <Q1>
+   ans: Stratum Lucidum
+
+2. Label the stratum highlighted in the epidermis. <Q2>
+   ans: Stratum Corneum
+
+3. Label the stratum highlighted in the epidermis. <Q3>
+   ans: Stratum Granulosum
+
+4. Label the stratum highlighted in the epidermis. <Q4>
+   ans: Stratum Spinosum
+   
+5. Label the stratum highlighted in the epidermis. <Q5>
+   ans: Stratum Basale
+   
+6. What is the specimen of this structure?
+   ans: Plantar surface of animal's paw
+
+[General]
+1. What is the most numerous papillae? 
+   ans: Filiform papillae
+
+2. The most numerous papillae cover how much of the anterior dorsal tongue? 
+   ans: 2/3
+   
+3. What papillae is primarily found at the tip and lateral edges of the tongue? 
+   ans: Fungiform papillae
+
+4. What papillae is the least numerous (8 - 12 total)? 
+   ans: Circumvallate papillae
+
+5. The cranial nerve that supply the anterior area of the tongue? 
+   ans: CN VII / Facial nerve
+   
+6. The cranial nerve that supply the posterior area of the tongue? 
+   ans: CN IX / Glossopharyngeal nerve
+
+7. The cranial nerve that supply the epiglottis of the tongue? 
+   ans: CN X / Vagus nerve
+
+8. A stratum layer in the epidermis where cells are flattened.
+   ans: Stratum Corneum
+
+9. A stratum layer in the epidermis where cells are keratinized/die.
+   ans: Stratum Granulosum
+   
+10. A stratum layer in the epidermis where cells are spiny / polyhedral.
+   ans: Stratum Spinosum
+
+11. A stratum layer in the epidermis where cells are cuboidal.
+   ans: Stratum Basale
+
+12. A stratum layer in the epidermis which can only be found in thick skin.
+   ans: Stratum Lucidum.
+
+13. Taste buds in the fungiform papillae taste what?
+   ans: Stratum Lucidum.
