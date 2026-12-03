@@ -76,10 +76,10 @@ var CILLI_FILES = [
   "(2Y, 1st Sem) Histology/#3 Connective Tissue/Dense_Connective_Tissue_Q3.png",
   "(2Y, 1st Sem) Histology/#3 Connective Tissue/Dense_Connective_Tissue_Q3_V1.png",
   "(2Y, 1st Sem) Histology/#3 Connective Tissue/Dense_Connective_Tissue_Q4.png",
-  "(2Y, 1st Sem) Histology/#3 Connective Tissue/Elastic_Connective_Tissue.png"
-  "(2Y, 1st Sem) Histology/#3 Connective Tissue/Lymphoid_Connective_Tissue.png"
-  "(2Y, 1st Sem) Histology/#3 Connective Tissue/Lymphoid_Connective_Tissue_V1.png"
-  "(2Y, 1st Sem) Histology/#3 Connective Tissue/Lymphoid_Connective_Tissue_Q1.png"
+  "(2Y, 1st Sem) Histology/#3 Connective Tissue/Elastic_Connective_Tissue.png",
+  "(2Y, 1st Sem) Histology/#3 Connective Tissue/Lymphoid_Connective_Tissue.png",
+  "(2Y, 1st Sem) Histology/#3 Connective Tissue/Lymphoid_Connective_Tissue_V1.png",
+  "(2Y, 1st Sem) Histology/#3 Connective Tissue/Lymphoid_Connective_Tissue_Q1.png",
   "(2Y, 1st Sem) Histology/#3 Connective Tissue/Mesenchymal_Connective_Tissue.png",
   "(2Y, 1st Sem) Histology/#3 Connective Tissue/Mesenchymal_Connective_Tissue_Q1.png",
   "(2Y, 1st Sem) Histology/#3 Connective Tissue/Mesenchymal_Connective_Tissue_Q2.png",
@@ -153,16 +153,16 @@ var CILLI_FILES = [
   "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Spinal_Cord_Q2.png",
   "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Spinal_Cord_Q3.png",
   "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Small_Nerve.png",
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Small_Nerve_Q1.png"
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Small_Nerve_Q2.png"
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Small_Nerve_Q3.png"
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Small_Nerve_Q4.png"
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum.png"
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q1.png"
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q2.png"
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q3.png"
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q4.png"
-  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q5.png"
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Small_Nerve_Q1.png",
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Small_Nerve_Q2.png",
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Small_Nerve_Q3.png",
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Small_Nerve_Q4.png",
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum.png",
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q1.png",
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q2.png",
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q3.png",
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q4.png",
+  "(2Y, 1st Sem) Histology/#6 Muscular Tissue/Cerebellum_Q5.png",
 
   // EXERCISE 7: (2Y, 1st Sem) Histology › Cardiovascular Tissue
   "(2Y, 1st Sem) Histology/#7 Cardiovascular Tissue/#7_Cardiovascular_Tissue.txt",
