@@ -1,0 +1,147 @@
+// Cardiovascular_Tissue.txt 
+
+[Heart]
+1. Label the layer highlighted. <Q1>
+   ans: Endocardium layer
+   
+2. Label the layer highlighted. <Q2>
+   ans: Myocardium
+
+3. This layer is a mass made up of what? <Q2>
+   ans: Cardiac muscle
+   
+4. Label the layer highlighted. <Q3>
+   ans: Endothelial layer
+   
+5. The sublayer directly below this layer is primarily composed of which type of connective tissue? <Q3>
+   ans: Thin areolar connective tissue / Loose areolar connective tissue
+   
+6. Label the layer highlighted. <Q4>
+   ans: Endocardial layer
+
+7. Label the layer highlighted. <Q5>
+   ans: Endothelium
+
+8. What is the specimen of this structure?
+   ans: Heart / Inner portion of the heart wall at the tip of the right atrio-ventricular orifice
+
+9. How many layers are in the tunica media of this structure?
+   ans: 0
+
+10. The cardiac skeleton is represented by this tissue wherein specialized fibers or ____ are seen.
+   ans: Purkinje fibers / Purkinje fiber
+
+[Large Artery]
+1. What is the specimen of this structure?
+   ans: Aorta
+
+2. In this system, what do you call this structure? <Q1>
+   ans: Vas vasorum / Vasa vasorum
+
+3. T/F: This structure is a nutrient blood vessel that can only be found in blood veseels more than 2 mm in diameter. <Q1>
+   ans: F / 1 mm
+
+3. How many layers are in the tunica media of this structure? (Input only the lower limit)
+   ans: 40
+
+4. What is the function of this structure?
+   ans: Maintains arterial blood pressure / Continuinity of circulation in diastole
+
+
+[Medium Artery]
+1. Label the layer highlighted. <Q1>
+   ans: Tunica media
+
+2. This layer is thicker in which blood vessel? <Q1>
+   ans: Arteries / Artery
+
+3. Label the layer highlighted. <Q2>
+   ans: Endothelium
+
+4. Label the layer highlighted. <Q3>
+   ans: Internal elastic lamina
+
+5. Label the layer highlighted. <Q4>
+   ans: Tunica adventitia
+   
+6. This layer is thicker in which blood vessel? <Q4>
+   ans: Veins / Vein
+
+7. Label the layer highlighted. <Q5>
+   ans: Tunica intima
+
+8. What is the specimen of this structure?
+   ans: Proximal part of the brachial artery
+   
+9. How many layers are in the tunica media of this structure? (Input only the upper limit)
+   ans: 39
+
+10. What is the function of this structure?
+   ans: Controls blood pressure
+
+[Medium Vein]
+1. What is the specimen of this structure?
+   ans: Proximal part of the brachial vein
+
+2. What is the function of this structure?
+   ans: Prevent backflow of blood
+
+[Small Artery]
+1. What is the specimen of this structure?
+   ans: Tongue / Circumvallate Papillae
+   
+2. How many layers are in the tunica media of this structure? (Input only the upper limit)
+   ans: 8
+
+[Arteriole]
+1. What is the specimen of this structure?
+   ans: Tongue / Circumvallate Papillae
+
+2. How many layers are in the tunica media of this structure? (Input only the upper limit)
+   ans: 2
+
+3. What is the function of this layer?
+   ans: Flow regulator for capillary beds
+
+[Small Vein]
+1. What is the specimen of this structure?
+   ans: Tongue / Circumvallate Papillae
+   
+2. How many layers are in the tunica media of this structure? (Input only the upper limit)
+   ans: 8
+
+[Venule]
+1. What is the specimen of this structure?
+   ans: Tongue / Circumvallate Papillae
+   
+2. How many layers are in the tunica media of this structure? (Input only the upper limit)
+   ans: 2
+
+[General]
+1. T/F: The capillary is a blood vessel that are usually collapsed in H&E preparations.
+   ans: T / True
+
+2. What are the organs that compose the cardiovascular system?
+   ans: Hollow organs / Organs that follow a common structural plan
+
+3. What is the other name of the outermost component of the tunica intima/internal elastic lamina?
+   ans: Fenestrated membrane of Henle
+
+4. The primary component of the tunica media is what?
+   ans: Smooth muscle
+
+5. The muscle found in the tunica media is arranged how?
+   ans: Circular / Circularly / Spiral
+
+6. What separates the the tunica adventitia from the tunica media?
+   ans: External elastic lamina
+
+7. These are unmyelinated nerve fibers (both sensory and vasomotor) of the ANS that form networks in the tunica adventitia and then dip into the tunica media.
+   ans: Nervus vasorum / Nervi vasorum
+
+6. These are sensory and vasomotor fibers of the blood vessels that form networks in the epineurium and then dip into the nerve, wherein they serve.
+   ans: Nervus nervorum / Nervi nervorum
+
+// ADD: Dense areolar = , thin areolar, adipose (for the parts smth)
+
+
