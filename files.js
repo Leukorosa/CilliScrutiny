@@ -94,7 +94,7 @@ var CILLI_FILES = [
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Adult_Hyaline_Cartilage_Q4.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Adult_Hyaline_Cartilage_Q5.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Adult_Hyaline_Cartilage_Q6.png",
-  "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Bone_TIssue.png",
+  "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Bone_Tissue.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Bone_Tissue_V1.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Bone_Tissue_Q1.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Bone_Tissue_Q2.png",
