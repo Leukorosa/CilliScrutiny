@@ -25,6 +25,7 @@ var CILLI_FILES = [
   "(2Y, 1st Sem) Histology/#1 Cell Structure/Liver_Cell_Q2_V3.png",
   "(2Y, 1st Sem) Histology/#1 Cell Structure/Liver_Cell_Q3.png",
   "(2Y, 1st Sem) Histology/#1 Cell Structure/Liver_Cell_Q4.png",
+  "(2Y, 1st Sem) Histology/#1 Cell Structure/Liver_Cell_Q4_V1.png",
   "(2Y, 1st Sem) Histology/#1 Cell Structure/Granulosa_Lutein_Cell.png",
 
   // EXERCISE 2: (2Y, 1st Sem) Histology › Epithelium
@@ -97,7 +98,6 @@ var CILLI_FILES = [
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Adult_Hyaline_Cartilage_Q4.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Adult_Hyaline_Cartilage_Q5.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Adult_Hyaline_Cartilage_Q6.png",
-  "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Adult_Hyaline_Cartilage_V7.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Bone_Tissue.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Bone_Tissue_V1.png",
   "(2Y, 1st Sem) Histology/#4 Cartilage and Bone/Bone_Tissue_Q1.png",
@@ -196,7 +196,7 @@ var CILLI_FILES = [
   "(2Y, 1st Sem) Histology/#7 Cardiovascular Tissue/General.png",
     
   //EXERCISE 8: (2Y, 1st Sem) Histology › Skin & Tongue
-  "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Skin_and_Tongue.txt",
+  "(2Y, 1st Sem) Histology/#8 Skin and Tongue/#8_Skin_and_Tongue.txt",
   "(2Y, 1st Sem) Histology/#8 Skin and Tongue/General.png",
   "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Thick_Skin.png",
   "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Thick_Skin_V1.png",
@@ -226,6 +226,7 @@ var CILLI_FILES = [
   "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Thin_Skin_Q11.png",
   "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Thin_Skin_Q11_V1.png",
   "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Thin_Skin_Q12.png",
+  "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Thin_Skin_Q12_V1.png",
   "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Thin_Skin_Q13.png",
   "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Thin_Skin_Q14.png",
   "(2Y, 1st Sem) Histology/#8 Skin and Tongue/Thin_Skin_Q15.png",
