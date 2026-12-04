@@ -65,7 +65,7 @@
 
 [Plain Simple Columnar Epithelium]
 1. Label the part highlighted. <Q1>
-   ans: Basal surface / apical surface
+   ans: Basal surface
    
 2. Label the part highlighted. <Q2>
    ans: Free surface
