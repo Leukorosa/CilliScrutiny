@@ -1,4 +1,4 @@
-// Connective_Tissue.txt 
+⁶// Connective_Tissue.txt 
 
 [Dense Connective Tissue]
 1. How would you describe this section of the specimen? <Q1>
@@ -111,7 +111,7 @@
    ans: Germinal center of Flemming
 
 2. What is the function of this structure?. <Q1>
-   ans: SMTH LYMPHOCYTES IDKKK??? CHECK
+   ans: Production of lymphocytes
 
 3. What is the specimen of this structure?
    ans: Palatine tonsil
@@ -120,7 +120,7 @@
    ans: Palatine tonsil / lymph node
 
 5. What are the preponderant cells of this structure?
-   ans: Fibroblasts
+   ans: Lymphocytes
 
 6. What are the preponderant fibers of this structure?
    ans: Reticular fibers
