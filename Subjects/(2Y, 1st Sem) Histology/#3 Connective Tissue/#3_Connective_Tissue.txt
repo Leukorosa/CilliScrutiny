@@ -42,13 +42,13 @@
    ans: Vertebral column
 
 4. Label the structure highlighted. <Q2>
-   ans: Neural tube
+   ans: Central canal
    
 5. This structure develops into what? <Q2>
    ans: Central nervous system
    
 6. Label the structure highlighted. <Q3>
-   ans: Central canal
+   ans: Neural tube
    
 7. What is the specimen of this structure?
    ans: Pig embryo
